@@ -10,4 +10,4 @@
 1. I would suggest using any toolchain I used POSTman. 
 2. Set url for Mongodb in data.php, I have created a Constant variable so this will on be set once.
 3. To access the api use POSTman, [url]/api/ and post json array eg. { "id" :123 }
-4. If you access [url]/api.php you will not be able to access anything
+4. If you access [url]/api.php you will receive a Forbidden Page
