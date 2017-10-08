@@ -3,7 +3,7 @@
 ##  Question1.php
 1. run in browser eg. [url]/Question1.php
 ***
-## Question2.php run in browser eg. [url]/Question1.php
+## Question2.php 
 run in browser eg. [url]/Question2.php
 ***
 ## Question 3: 
