@@ -1,10 +1,10 @@
 # Welcome to the My Lab Assessment
 ***
 ##  Question1.php
-1. run in browser eg. [base_url]/Question1.php
+1. run in browser eg. [base_url]/question1.php
 ***
 ## Question2.php 
-1. run in browser eg. [base_url]/Question2.php
+1. run in browser eg. [base_url]/question2.php
 ***
 ## Question 3: 
 1. A REST Client is required, I suggest POSTman or Insomnia 
