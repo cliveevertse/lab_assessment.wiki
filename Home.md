@@ -1,9 +1,9 @@
 # Welcome to the My Lab Assessment
 ***
-##  Question1.php
+##  Question 1
 1. run in browser eg. [base_url]/question1.php
 ***
-## Question2.php 
+## Question 2 
 1. run in browser eg. [base_url]/question2.php
 ***
 ## Question 3: 
